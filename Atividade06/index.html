@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>TechNews - Acessibilidade Visual</title>
+
+    <style>
+        /* ===== ESTILO PADRÃO (MODO LIGHT) ===== */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #ffffff;
+            color: #222;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            transition: background-color 0.4s, color 0.4s;
+        }
+
+       
+
+        h1 {
+            margin-bottom: 15px;
+        }
+
+        p {
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        button {
+            padding: 12px 20px;
+            margin: 5px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        .dark-btn {
+            background-color: #222;
+            color: #fff;
+        }
+
+        .light-btn {
+            background-color: #ddd;
+            color: #000;
+        }
+
+        /* ===== MODO DARK ===== */
+        body.dark-mode {
+            background-color: #000000;
+            color: #eaeaea;
+        }
+
+       
+
+        body.dark-mode .light-btn {
+            background-color: #aaa;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>História de Tanjiro Kamado</h1>
+
+        <p>
+            TanjiroTanjiro Kamado, protagonista de Demon Slayer: Kimetsu no Yaiba,
+             é um jovem bondoso que se torna caçador de demônios após ter sua família 
+             massacrada por Muzan Kibutsuji e sua irmã, Nezuko, transformada em Oni. 
+             Motivado a encontrar uma cura para a irmã, ele treina com Sakonji Urokodaki, 
+             dominando a "Respiração da Água" e a "Respiração do Sol". 
+        </p>
+
+        <button class="dark-btn" onclick="ativarDark()">🌙 Modo Dark 🌙</button>
+        <button class="light-btn" onclick="ativarLight()">☀️ Modo Light ☀️</button>
+    </div>
+
+    <script>
+        function ativarDark() {
+            document.body.classList.add("dark-mode");
+        }
+
+        function ativarLight() {
+            document.body.classList.remove("dark-mode");
+        }
+    </script>
+
+</body>
+</html>
